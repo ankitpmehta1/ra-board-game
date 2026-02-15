@@ -1,0 +1,18 @@
+{
+  "name": "ra-board-game",
+  "version": "1.0.0",
+  "description": "Multiplayer web app for the board game Ra by Reiner Knizia",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "uuid": "^9.0.0"
+  }
+}
